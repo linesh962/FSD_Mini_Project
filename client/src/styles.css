@@ -1,0 +1,51 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; background: radial-gradient(circle at top, #1b2340, #0b0f1e 60%); color: #e8ecf8; min-height: 100vh; }
+a { color: #8fd3ff; text-decoration: none; }
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 32px; border-bottom: 1px solid #1f2a48; }
+.nav > div { display: flex; gap: 16px; align-items: center; }
+.brand { font-weight: 800; font-size: 20px; background: linear-gradient(90deg, #6ee7ff, #a78bfa); -webkit-background-clip: text; color: transparent; }
+.page { max-width: 1100px; margin: 0 auto; padding: 32px 20px; }
+.hero { text-align: center; padding: 80px 0; }
+.hero h1 { font-size: 46px; line-height: 1.15; max-width: 760px; margin: 0 auto 16px; }
+.hero p { color: #aab4d4; font-size: 18px; }
+.btn, .ghost { border: none; border-radius: 10px; padding: 12px 20px; font-size: 15px; cursor: pointer; font-weight: 600; }
+.btn { background: linear-gradient(90deg, #6ee7ff, #a78bfa); color: #0b0f1e; display: inline-block; }
+.ghost { background: transparent; color: #cfd8f5; border: 1px solid #33406a; }
+.ghost:disabled { opacity: .4; cursor: default; }
+.btn.small { padding: 8px 14px; font-size: 13px; margin-top: 10px; }
+.card { background: #141b33; border: 1px solid #222e52; border-radius: 16px; padding: 22px; margin-bottom: 20px; }
+.narrow { max-width: 420px; margin: 40px auto; display: flex; flex-direction: column; gap: 12px; }
+.wide { max-width: 720px; margin: 20px auto; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; margin-bottom: 24px; }
+.grid .card { margin: 0; display: flex; flex-direction: column; }
+input, textarea { width: 100%; background: #0d1329; border: 1px solid #2a3760; color: #e8ecf8; border-radius: 10px; padding: 12px; font-size: 15px; font-family: inherit; }
+label { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; color: #aab4d4; font-size: 14px; }
+.row { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin-top: 18px; }
+.row input { flex: 1; }
+.bar { background: #1e2a44; border-radius: 99px; height: 10px; overflow: hidden; margin: 10px 0; }
+.bar span { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #6ee7ff, #a78bfa); }
+.bar span.ok { background: #4ade80; }
+.bar span.miss { background: #fbbf24; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.chip { background: #0d1329; border: 1px solid #2a3760; color: #cfd8f5; padding: 8px 14px; border-radius: 99px; cursor: pointer; }
+.chip.on { background: #6ee7ff22; border-color: #6ee7ff; color: #6ee7ff; }
+.steps { display: flex; gap: 14px; margin-bottom: 18px; color: #5d6a92; font-size: 14px; flex-wrap: wrap; }
+.steps .on { color: #6ee7ff; font-weight: 600; }
+.error { color: #f87171; }
+.muted { color: #8a95b8; }
+.small { font-size: 13px; }
+.center { text-align: center; color: #8a95b8; margin-top: 60px; }
+.link { color: #8fd3ff; cursor: pointer; text-align: center; font-size: 14px; }
+.gap-row { display: grid; grid-template-columns: 140px 1fr 70px; align-items: center; gap: 12px; margin-bottom: 8px; }
+.gap-row .bar { margin: 0; }
+.step { flex-direction: row; align-items: center; color: #e8ecf8; padding: 10px; border-radius: 10px; margin-bottom: 6px; }
+.step input { width: auto; }
+.step.done { opacity: .5; text-decoration: line-through; }
+.chat { max-height: 320px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+.bubble { padding: 10px 14px; border-radius: 12px; max-width: 80%; line-height: 1.45; font-size: 14px; white-space: pre-wrap; }
+.bubble.user { align-self: flex-end; background: #6ee7ff22; }
+.bubble.assistant { align-self: flex-start; background: #1e2a44; }
+@media (max-width: 640px) { .hero h1 { font-size: 30px; } .gap-row { grid-template-columns: 100px 1fr 60px; } }
+.job { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222e52; }
+.feedback { margin-top: 14px; }
+.ghost.small { padding: 6px 12px; font-size: 13px; }

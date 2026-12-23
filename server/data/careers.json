@@ -1,0 +1,91 @@
+[
+  {
+    "slug": "full-stack-developer",
+    "title": "Full-Stack Developer",
+    "description": "Builds both the user-facing web app and the server, databases and APIs behind it.",
+    "interests": ["Building", "Analyzing"],
+    "requiredSkills": [
+      {"name": "javascript", "weight": 10}, {"name": "react", "weight": 9}, {"name": "node.js", "weight": 9},
+      {"name": "mongodb", "weight": 7}, {"name": "git", "weight": 6}, {"name": "typescript", "weight": 5}, {"name": "css", "weight": 4}
+    ],
+    "salaryINR": "6-18", "outlook": "Very high demand",
+    "courses": [
+      {"title": "React - The Complete Guide", "provider": "Udemy", "hours": 48, "skill": "react"},
+      {"title": "Node.js Crash Course", "provider": "freeCodeCamp", "hours": 8, "skill": "node.js"},
+      {"title": "MongoDB University M001", "provider": "MongoDB", "hours": 12, "skill": "mongodb"}
+    ]
+  },
+  {
+    "slug": "data-scientist",
+    "title": "Data Scientist",
+    "description": "Turns messy data into predictions and decisions using statistics and machine learning.",
+    "interests": ["Analyzing", "Research"],
+    "requiredSkills": [
+      {"name": "python", "weight": 10}, {"name": "statistics", "weight": 9}, {"name": "machine learning", "weight": 9},
+      {"name": "data analysis", "weight": 8}, {"name": "sql", "weight": 7}, {"name": "excel", "weight": 3}
+    ],
+    "salaryINR": "8-25", "outlook": "Strong growth",
+    "courses": [
+      {"title": "Machine Learning Specialization", "provider": "Coursera", "hours": 60, "skill": "machine learning"},
+      {"title": "SQL for Data Analysis", "provider": "Mode", "hours": 10, "skill": "sql"}
+    ]
+  },
+  {
+    "slug": "ux-ui-designer",
+    "title": "UX/UI Designer",
+    "description": "Designs how products look and feel, shaping screens around real user needs.",
+    "interests": ["Designing", "Creative", "Helping"],
+    "requiredSkills": [
+      {"name": "figma", "weight": 10}, {"name": "ui design", "weight": 9}, {"name": "communication", "weight": 6},
+      {"name": "html", "weight": 3}, {"name": "css", "weight": 4}
+    ],
+    "salaryINR": "5-16", "outlook": "Steady growth",
+    "courses": [
+      {"title": "Google UX Design Certificate", "provider": "Coursera", "hours": 180, "skill": "ui design"},
+      {"title": "Figma for Beginners", "provider": "Figma Learn", "hours": 6, "skill": "figma"}
+    ]
+  },
+  {
+    "slug": "product-manager",
+    "title": "Product Manager",
+    "description": "Decides what to build and why, coordinating engineering, design and business goals.",
+    "interests": ["Leading", "Analyzing"],
+    "requiredSkills": [
+      {"name": "project management", "weight": 9}, {"name": "communication", "weight": 9},
+      {"name": "leadership", "weight": 8}, {"name": "data analysis", "weight": 6}, {"name": "writing", "weight": 5}, {"name": "sql", "weight": 3}
+    ],
+    "salaryINR": "12-30", "outlook": "High demand, competitive",
+    "courses": [
+      {"title": "Product Management Fundamentals", "provider": "Coursera", "hours": 20, "skill": "project management"}
+    ]
+  },
+  {
+    "slug": "devops-engineer",
+    "title": "DevOps Engineer",
+    "description": "Automates how software is built, shipped and kept running reliably in the cloud.",
+    "interests": ["Building", "Analyzing"],
+    "requiredSkills": [
+      {"name": "docker", "weight": 9}, {"name": "aws", "weight": 9}, {"name": "git", "weight": 7},
+      {"name": "python", "weight": 5}, {"name": "javascript", "weight": 3}
+    ],
+    "salaryINR": "7-22", "outlook": "Strong growth",
+    "courses": [
+      {"title": "Docker Mastery", "provider": "Udemy", "hours": 20, "skill": "docker"},
+      {"title": "AWS Cloud Practitioner Essentials", "provider": "AWS Skill Builder", "hours": 6, "skill": "aws"}
+    ]
+  },
+  {
+    "slug": "content-strategist-seo",
+    "title": "SEO and Content Strategist",
+    "description": "Plans content and search strategy so the right people find a brand online.",
+    "interests": ["Creative", "Helping"],
+    "requiredSkills": [
+      {"name": "seo", "weight": 9}, {"name": "writing", "weight": 10}, {"name": "communication", "weight": 6},
+      {"name": "data analysis", "weight": 4}, {"name": "excel", "weight": 3}
+    ],
+    "salaryINR": "4-12", "outlook": "Steady demand",
+    "courses": [
+      {"title": "Google Digital Marketing and E-commerce", "provider": "Coursera", "hours": 150, "skill": "seo"}
+    ]
+  }
+]

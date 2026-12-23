@@ -1,0 +1,12 @@
+[
+  {"title": "Junior Full-Stack Developer", "company": "Startup A", "location": "Remote", "skills": ["javascript", "react", "node.js", "mongodb", "git"], "link": "https://example.com/jobs/1"},
+  {"title": "Frontend Intern", "company": "Agency B", "location": "Mumbai", "skills": ["javascript", "react", "css", "html", "git"], "link": "https://example.com/jobs/2"},
+  {"title": "Data Analyst Intern", "company": "Retail C", "location": "Pune", "skills": ["python", "sql", "excel", "data analysis", "tableau"], "link": "https://example.com/jobs/3"},
+  {"title": "Machine Learning Engineer (Entry)", "company": "AI Lab D", "location": "Bengaluru", "skills": ["python", "machine learning", "tensorflow", "pandas", "statistics"], "link": "https://example.com/jobs/4"},
+  {"title": "UI Designer", "company": "Product E", "location": "Remote", "skills": ["figma", "ui design", "communication", "css"], "link": "https://example.com/jobs/5"},
+  {"title": "Associate Product Manager", "company": "Platform F", "location": "Hyderabad", "skills": ["project management", "communication", "data analysis", "agile", "jira"], "link": "https://example.com/jobs/6"},
+  {"title": "Junior DevOps Engineer", "company": "Cloud G", "location": "Remote", "skills": ["docker", "aws", "linux", "git", "kubernetes"], "link": "https://example.com/jobs/7"},
+  {"title": "SEO Executive", "company": "Media H", "location": "Delhi", "skills": ["seo", "writing", "excel", "data analysis"], "link": "https://example.com/jobs/8"},
+  {"title": "Backend Developer (Java)", "company": "Bank I", "location": "Mumbai", "skills": ["java", "sql", "rest api", "git", "linux"], "link": "https://example.com/jobs/9"},
+  {"title": "Mobile App Developer (Flutter)", "company": "App J", "location": "Remote", "skills": ["flutter", "dart", "git", "rest api", "agile"], "link": "https://example.com/jobs/10"}
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "software-developers",
+    "title": "Software Developers",
+    "description": "Develops software.",
+    "interests": [],
+    "requiredSkills": [
+      {
+        "name": "programming",
+        "weight": 9
+      },
+      {
+        "name": "critical thinking",
+        "weight": 8
+      },
+      {
+        "name": "mathematics",
+        "weight": 4
+      }
+    ],
+    "salaryINR": "n/a",
+    "outlook": "See O*NET Bright Outlook data",
+    "courses": []
+  }
+]

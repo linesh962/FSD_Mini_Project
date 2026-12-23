@@ -1,0 +1,26 @@
+{
+  "full-stack-developer": [
+    {"q": "How do you structure a REST API for a web app?", "keywords": ["rest", "endpoint", "route", "http", "json", "middleware"]},
+    {"q": "Explain how you would secure a login system.", "keywords": ["hash", "bcrypt", "jwt", "token", "https", "salt"]}
+  ],
+  "data-scientist": [
+    {"q": "How do you handle missing values in a dataset?", "keywords": ["impute", "mean", "median", "drop", "missing", "mode"]},
+    {"q": "Explain overfitting and how to prevent it.", "keywords": ["training", "validation", "regularization", "cross", "generalize", "dropout"]}
+  ],
+  "ux-ui-designer": [
+    {"q": "How do you run user research before designing?", "keywords": ["interview", "user", "persona", "survey", "test", "usability"]},
+    {"q": "How do you make an interface accessible?", "keywords": ["contrast", "color", "keyboard", "screen reader", "aria", "font"]}
+  ],
+  "product-manager": [
+    {"q": "How would you prioritize a feature backlog?", "keywords": ["impact", "effort", "value", "priority", "roadmap", "customer"]},
+    {"q": "How do you measure a product's success?", "keywords": ["metric", "retention", "conversion", "kpi", "engagement", "goal"]}
+  ],
+  "devops-engineer": [
+    {"q": "What is the benefit of containers?", "keywords": ["docker", "portable", "isolation", "consistent", "environment", "image"]},
+    {"q": "How would you set up a CI/CD pipeline?", "keywords": ["build", "test", "deploy", "pipeline", "github", "automate"]}
+  ],
+  "content-strategist-seo": [
+    {"q": "How do you choose keywords for a blog post?", "keywords": ["search volume", "intent", "competition", "keyword", "research", "long-tail"]},
+    {"q": "What makes content rank well?", "keywords": ["quality", "backlink", "relevance", "title", "meta", "user"]}
+  ]
+}
